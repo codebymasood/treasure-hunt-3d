@@ -4,18 +4,18 @@ A small 3D island adventure built with Python and Ursina. Explore a walled islan
 
 [راهنمای فارسی](README.fa.md) · [Project report (Persian)](docs/project-report-fa.txt)
 
-![Gameplay on the island](docs/screenshots/gameplay.png)
+![Gameplay on the island](docs//gameplay.png)
 
 <details>
 <summary>More screenshots</summary>
 
 ### Main menu
 
-![Main menu](docs/screenshots/main-menu.png)
+![Main menu](docs//main-menu.png)
 
 ### Island paths
 
-![Island paths](docs/screenshots/island-path.png)
+![Island paths](docs//island-path.png)
 
 </details>
 
